@@ -1,0 +1,138 @@
+{
+  "version": "2.1.0",
+  "id": "TS1-029-FOTOS",
+  "createdAt": "2026-11-17T13:12:08.909Z",
+  "updatedAt": "2026-11-17T13:12:08.912Z",
+  "lab": {
+    "name": "Laboratório de Metrologia",
+    "logo": null,
+    "footer": ""
+  },
+  "instrument": {
+    "tag": "TS1",
+    "serial": "029",
+    "description": "RTD FOUR",
+    "type": "rtd",
+    "rangeMin": 30,
+    "rangeMax": 50,
+    "unit": "°C",
+    "manufacturer": "",
+    "model": "",
+    "location": "",
+    "sector": ""
+  },
+  "origin": {
+    "equipment": "Presys TA-25N",
+    "model": "TA-25N",
+    "serial": "",
+    "firmware": "",
+    "report": ""
+  },
+  "standard": {
+    "id": "",
+    "certificate": "",
+    "uncertainty": 0,
+    "k": 2,
+    "reference": "external",
+    "curve": "table",
+    "r0": "",
+    "a": "",
+    "b": "",
+    "c": "",
+    "low": "",
+    "high": "",
+    "calibrationDate": "",
+    "dueDate": ""
+  },
+  "environment": {
+    "date": "",
+    "technician": "",
+    "certificate": "",
+    "procedure": "",
+    "ambientTemp": "",
+    "humidity": "",
+    "notes": "Transcrição das fotos IMG_4402 e IMG_4403; execução, padrão e incerteza não informados. Conformidade simples, sem incorporar incerteza. AS LEFT não fornecido."
+  },
+  "task": {
+    "id": "",
+    "selectedPhase": "auto",
+    "uncertaintyStatus": "unknown",
+    "createdDate": "2016-11-29",
+    "inputRange": "30 a 50 °C",
+    "outputRange": "30 a 50 °C (RTD FOUR)",
+    "sensor": "RTD FOUR",
+    "stabilizationSeconds": 15,
+    "scanny": "N",
+    "pdf": "Y",
+    "v": "N"
+  },
+  "measurement": {
+    "mode": "direct",
+    "signalUnit": "°C",
+    "signalMin": 4,
+    "signalMax": 20
+  },
+  "setup": {
+    "calibrator": "TA-25N",
+    "insert": "standard",
+    "insertId": "",
+    "immersion": "",
+    "fit": "",
+    "justification": ""
+  },
+  "input": {
+    "kind": "RTD",
+    "subtype": "Pt-100",
+    "wires": 4,
+    "scale": "ITS-90",
+    "cjc": "internal",
+    "cjcValue": ""
+  },
+  "audit": [],
+  "thermostat": {
+    "cycles": [],
+    "target": "",
+    "tolerance": "",
+    "maxHysteresis": "",
+    "event": "open"
+  },
+  "tolerance": {
+    "mode": "percent_span",
+    "value": 0.5,
+    "fullScale": ""
+  },
+  "decision": {
+    "rule": "simple"
+  },
+  "uncertainty": {
+    "resolution": 0,
+    "repeatability": 0,
+    "stability": 0,
+    "useAutoRepeatability": false,
+    "components": []
+  },
+  "points": [
+    {
+      "nominal": 30,
+      "ref": 30,
+      "measured": 29.73,
+      "originalError": -0.27,
+      "pointTolerance": 0.3,
+      "phase": "as_found"
+    },
+    {
+      "nominal": 50,
+      "ref": 50,
+      "measured": 49.7,
+      "originalError": -0.3,
+      "pointTolerance": 0.5,
+      "phase": "as_found"
+    }
+  ],
+  "meta": {
+    "demo": false,
+    "source": "Fotos IMG_4402.jpg e IMG_4403.jpg (transcrição; não é formato nativo Presys)",
+    "importedAt": "",
+    "file": null
+  }
+}

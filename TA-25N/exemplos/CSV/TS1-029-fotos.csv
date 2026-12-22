@@ -1,0 +1,17 @@
+﻿Formato: intercâmbio TA-25N LAB; não é CSV nativo Presys
+INCERTEZA: NÃO INFORMADA
+TAG: TS1
+NÚMERO DE SÉRIE: 029
+CRIADA EM: 2016-11-29
+FAIXA DE ENTRADA: 30 a 50 °C
+FAIXA DE SAÍDA: 30 a 50 °C (RTD FOUR)
+SENSOR: RTD FOUR
+TEMPO DE ESTABILIZAÇÃO: 15
+Scanny: N
+PDF: Y
+V: N
+Ponto;Sentido;Referencia (°C);Indicado (°C);Esperado (°C);Desvio (°C);Tolerancia (°C);Incerteza U (°C);Desvio/Tolerancia (%);Status;Hora;Observacao;Fase;Sinal medido;Sinal esperado;Unidade sinal;Erro sinal;Calibracao nominal;Erro original
+1;Subida;30,000;29,730;30,000;-0,270;0,300;—;90,0;Conforme;;;as_found;29.73;30;°C;-0.2699999999999996;30;-0.27
+2;Subida;50,000;49,700;50,000;-0,300;0,500;—;60,0;Conforme;;;as_found;49.7;50;°C;-0.29999999999999716;50;-0.3
+Resumo
+Conformidade;conforme

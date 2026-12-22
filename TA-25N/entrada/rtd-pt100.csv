@@ -1,0 +1,11 @@
+Ponto;Sentido;Referência (°C);Indicado (°C);Erro (°C);Estabilidade (°C)
+1;Subida;-20;-19,95;0,05;0,02
+2;Subida;0;-0,02;-0,02;0,02
+3;Subida;40;40,08;0,08;0,02
+4;Subida;80;80,11;0,11;0,02
+5;Subida;120;120,14;0,14;0,02
+6;Subida;150;150,18;0,18;0,02
+7;Descida;120;120,16;0,16;0,02
+8;Descida;80;80,1;0,1;0,02
+9;Descida;40;40,06;0,06;0,02
+10;Descida;0;0,01;0,01;0,02

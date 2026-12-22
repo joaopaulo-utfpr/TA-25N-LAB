@@ -1,0 +1,370 @@
+{
+  "records": [
+    {
+      "version": "2.1.0",
+      "id": "TESTE-HIST-01-1",
+      "createdAt": "2026-11-16T12:00:00Z",
+      "updatedAt": "2026-11-16T12:00:00Z",
+      "lab": {
+        "name": "LABORATÓRIO DE TESTES - DADOS FICTÍCIOS",
+        "logo": null,
+        "footer": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+      },
+      "instrument": {
+        "tag": "TESTE-HIST-01",
+        "serial": "FICTICIO-TESTE-HIST-01",
+        "model": "MODELO DE TESTE",
+        "manufacturer": "DADOS FICTÍCIOS",
+        "type": "indicador",
+        "description": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado.",
+        "rangeMin": 0,
+        "rangeMax": 100,
+        "unit": "°C",
+        "sector": "TESTES DE SOFTWARE"
+      },
+      "origin": {
+        "equipment": "Presys TA-25N",
+        "model": "TA-25N",
+        "serial": "FICTICIO-TA25N",
+        "report": "EXEMPLO-TESTE-HIST-01"
+      },
+      "environment": {
+        "date": "2026-09-01",
+        "technician": "OPERADOR FICTÍCIO",
+        "certificate": "EXEMPLO-TESTE-HIST-01",
+        "procedure": "TESTE DE SOFTWARE; NÃO É PROCEDIMENTO DE CALIBRAÇÃO",
+        "ambientTemp": 23,
+        "humidity": 50,
+        "notes": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+      },
+      "standard": {
+        "id": "PADRAO-FICTICIO",
+        "certificate": "EXEMPLO-SEM-VALIDADE",
+        "uncertainty": 0.05,
+        "k": 2,
+        "reference": "external"
+      },
+      "tolerance": {
+        "mode": "absolute",
+        "value": 0.5
+      },
+      "decision": {
+        "rule": "simple"
+      },
+      "uncertainty": {
+        "resolution": 0,
+        "repeatability": 0,
+        "stability": 0,
+        "useAutoRepeatability": true,
+        "components": []
+      },
+      "task": {
+        "id": "TESTE-HIST-01",
+        "selectedPhase": "auto"
+      },
+      "measurement": {
+        "mode": "direct",
+        "signalUnit": "°C",
+        "signalMin": 4,
+        "signalMax": 20
+      },
+      "meta": {
+        "demo": false,
+        "source": "EXEMPLO FICTÍCIO",
+        "importedAt": "",
+        "file": null
+      },
+      "points": [
+        {
+          "id": "TESTE-HIST-01-p-1",
+          "ref": 0,
+          "measured": 0.02,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-2",
+          "ref": 25,
+          "measured": 25.025,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-3",
+          "ref": 50,
+          "measured": 50.033333,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-4",
+          "ref": 75,
+          "measured": 75.05,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-5",
+          "ref": 100,
+          "measured": 100.1,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        }
+      ]
+    },
+    {
+      "version": "2.1.0",
+      "id": "TESTE-HIST-01-2",
+      "createdAt": "2026-11-16T12:00:00Z",
+      "updatedAt": "2026-11-16T12:00:00Z",
+      "lab": {
+        "name": "LABORATÓRIO DE TESTES - DADOS FICTÍCIOS",
+        "logo": null,
+        "footer": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+      },
+      "instrument": {
+        "tag": "TESTE-HIST-01",
+        "serial": "FICTICIO-TESTE-HIST-01",
+        "model": "MODELO DE TESTE",
+        "manufacturer": "DADOS FICTÍCIOS",
+        "type": "indicador",
+        "description": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado.",
+        "rangeMin": 0,
+        "rangeMax": 100,
+        "unit": "°C",
+        "sector": "TESTES DE SOFTWARE"
+      },
+      "origin": {
+        "equipment": "Presys TA-25N",
+        "model": "TA-25N",
+        "serial": "FICTICIO-TA25N",
+        "report": "EXEMPLO-TESTE-HIST-01"
+      },
+      "environment": {
+        "date": "2026-10-01",
+        "technician": "OPERADOR FICTÍCIO",
+        "certificate": "EXEMPLO-TESTE-HIST-01",
+        "procedure": "TESTE DE SOFTWARE; NÃO É PROCEDIMENTO DE CALIBRAÇÃO",
+        "ambientTemp": 23,
+        "humidity": 50,
+        "notes": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+      },
+      "standard": {
+        "id": "PADRAO-FICTICIO",
+        "certificate": "EXEMPLO-SEM-VALIDADE",
+        "uncertainty": 0.05,
+        "k": 2,
+        "reference": "external"
+      },
+      "tolerance": {
+        "mode": "absolute",
+        "value": 0.5
+      },
+      "decision": {
+        "rule": "simple"
+      },
+      "uncertainty": {
+        "resolution": 0,
+        "repeatability": 0,
+        "stability": 0,
+        "useAutoRepeatability": true,
+        "components": []
+      },
+      "task": {
+        "id": "TESTE-HIST-01",
+        "selectedPhase": "auto"
+      },
+      "measurement": {
+        "mode": "direct",
+        "signalUnit": "°C",
+        "signalMin": 4,
+        "signalMax": 20
+      },
+      "meta": {
+        "demo": false,
+        "source": "EXEMPLO FICTÍCIO",
+        "importedAt": "",
+        "file": null
+      },
+      "points": [
+        {
+          "id": "TESTE-HIST-01-p-1",
+          "ref": 0,
+          "measured": 0.06,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-2",
+          "ref": 25,
+          "measured": 25.075,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-3",
+          "ref": 50,
+          "measured": 50.1,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-4",
+          "ref": 75,
+          "measured": 75.15,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-5",
+          "ref": 100,
+          "measured": 100.3,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        }
+      ]
+    },
+    {
+      "version": "2.1.0",
+      "id": "TESTE-HIST-01-3",
+      "createdAt": "2026-11-16T12:00:00Z",
+      "updatedAt": "2026-11-16T12:00:00Z",
+      "lab": {
+        "name": "LABORATÓRIO DE TESTES - DADOS FICTÍCIOS",
+        "logo": null,
+        "footer": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+      },
+      "instrument": {
+        "tag": "TESTE-HIST-01",
+        "serial": "FICTICIO-TESTE-HIST-01",
+        "model": "MODELO DE TESTE",
+        "manufacturer": "DADOS FICTÍCIOS",
+        "type": "indicador",
+        "description": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado.",
+        "rangeMin": 0,
+        "rangeMax": 100,
+        "unit": "°C",
+        "sector": "TESTES DE SOFTWARE"
+      },
+      "origin": {
+        "equipment": "Presys TA-25N",
+        "model": "TA-25N",
+        "serial": "FICTICIO-TA25N",
+        "report": "EXEMPLO-TESTE-HIST-01"
+      },
+      "environment": {
+        "date": "2026-11-16",
+        "technician": "OPERADOR FICTÍCIO",
+        "certificate": "EXEMPLO-TESTE-HIST-01",
+        "procedure": "TESTE DE SOFTWARE; NÃO É PROCEDIMENTO DE CALIBRAÇÃO",
+        "ambientTemp": 23,
+        "humidity": 50,
+        "notes": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+      },
+      "standard": {
+        "id": "PADRAO-FICTICIO",
+        "certificate": "EXEMPLO-SEM-VALIDADE",
+        "uncertainty": 0.05,
+        "k": 2,
+        "reference": "external"
+      },
+      "tolerance": {
+        "mode": "absolute",
+        "value": 0.5
+      },
+      "decision": {
+        "rule": "simple"
+      },
+      "uncertainty": {
+        "resolution": 0,
+        "repeatability": 0,
+        "stability": 0,
+        "useAutoRepeatability": true,
+        "components": []
+      },
+      "task": {
+        "id": "TESTE-HIST-01",
+        "selectedPhase": "auto"
+      },
+      "measurement": {
+        "mode": "direct",
+        "signalUnit": "°C",
+        "signalMin": 4,
+        "signalMax": 20
+      },
+      "meta": {
+        "demo": false,
+        "source": "EXEMPLO FICTÍCIO",
+        "importedAt": "",
+        "file": null
+      },
+      "points": [
+        {
+          "id": "TESTE-HIST-01-p-1",
+          "ref": 0,
+          "measured": 0.16,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-2",
+          "ref": 25,
+          "measured": 25.2,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-3",
+          "ref": 50,
+          "measured": 50.266667,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-4",
+          "ref": 75,
+          "measured": 75.4,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        },
+        {
+          "id": "TESTE-HIST-01-p-5",
+          "ref": 100,
+          "measured": 100.8,
+          "expected": "",
+          "direction": "Subida",
+          "phase": "unspecified",
+          "note": "DADOS FICTÍCIOS PARA TESTE DE SOFTWARE. Não representam calibração real. Não usar como certificado."
+        }
+      ]
+    }
+  ]
+}

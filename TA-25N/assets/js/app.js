@@ -62,7 +62,6 @@
 
   let pendingImport = null;
 
-  let bridgeFiles = [];
 
   let selectedHistoryTag = '';
 
@@ -941,7 +940,6 @@
 
     else if (view === 'relatorio') renderReport();
 
-    else if (view === 'importar') checkBridge();
 
   }
 
@@ -1151,7 +1149,6 @@
 
     if (/[?&]selftest=1/.test(window.location.search)) runSelfTests();
 
-    else checkBridge();
 
   }
 
@@ -2237,21 +2234,7 @@
 
     }
 
-    const refresh = $('#btnBridgeRefresh');
 
-    if (refresh) refresh.addEventListener('click', checkBridge);
-
-    const bridgeImport = $('#btnBridgeImport');
-
-    if (bridgeImport) bridgeImport.addEventListener('click', importBridgeFile);
-
-    const bridgeSelect = $('#bridgeSelect');
-
-    if (bridgeSelect) bridgeSelect.addEventListener('change', function () {
-
-      if (bridgeImport) bridgeImport.disabled = !bridgeFiles[Number(bridgeSelect.value)];
-
-    });
 
   }
 
@@ -3300,132 +3283,6 @@
     } finally {
 
       if (button) { button.disabled = false; button.innerHTML = original; }
-
-    }
-
-  }
-
-
-
-  /* ------------------------------------------------------------------ */
-
-  /* Ponte local — pasta entrada/                                        */
-
-  /* ------------------------------------------------------------------ */
-
-
-
-  async function checkBridge() {
-
-    const status = $('#bridgeStatus');
-
-    const select = $('#bridgeSelect');
-
-    const button = $('#btnBridgeImport');
-
-    try {
-
-      const controller = new AbortController();
-
-      const timer = window.setTimeout(function () { controller.abort(); }, 3500);
-
-      const response = await fetch('api/arquivos', { cache: 'no-store', signal: controller.signal });
-
-      window.clearTimeout(timer);
-
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-
-      const data = await response.json();
-
-      bridgeFiles = Array.isArray(data) ? data : (data.arquivos || []);
-
-      if (status) { status.textContent = 'online'; status.className = 'bridge-status ok'; }
-
-      if (select) {
-
-        select.innerHTML = '';
-
-        if (!bridgeFiles.length) {
-
-          select.innerHTML = '<option value="">Nenhum arquivo em entrada/</option>';
-
-        } else {
-
-          bridgeFiles.forEach(function (file, index) {
-
-            const option = document.createElement('option');
-
-            option.value = String(index);
-
-            option.textContent = (file.nome || file.name || 'arquivo') + ' · ' + formatBytes(file.tamanho || file.size || 0);
-
-            select.appendChild(option);
-
-          });
-
-        }
-
-      }
-
-      if (button) button.disabled = !bridgeFiles.length;
-
-      const hint = $('#bridgeHint');
-
-      if (hint) hint.innerHTML = bridgeFiles.length
-
-        ? 'Arquivos encontrados em <code>entrada/</code>. O arquivo é lido no navegador e não sai da máquina.'
-
-        : 'A pasta <code>entrada/</code> está vazia. Copie ali o PDF ou CSV emitido pelo TA-25N e clique em Atualizar.';
-
-    } catch (error) {
-
-      bridgeFiles = [];
-
-      if (status) { status.textContent = 'offline'; status.className = 'bridge-status off'; }
-
-      if (select) select.innerHTML = '<option value="">Abra pelo iniciar.bat para ativar</option>';
-
-      if (button) button.disabled = true;
-
-      const hint = $('#bridgeHint');
-
-      if (hint) hint.innerHTML = 'Para ler a pasta <code>entrada/</code>, execute <code>iniciar.bat</code> (servidor local em 127.0.0.1).';
-
-    }
-
-  }
-
-
-
-  async function importBridgeFile() {
-
-    const select = $('#bridgeSelect');
-
-    if (!select) return;
-
-    const info = bridgeFiles[Number(select.value)];
-
-    if (!info) return;
-
-    const name = info.nome || info.name;
-
-    try {
-
-      const response = await fetch('entrada/' + encodeURIComponent(name), { cache: 'no-store' });
-
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-
-      const blob = await response.blob();
-
-      const file = new File([blob], name, { type: blob.type || 'application/octet-stream' });
-
-      selectFile(file);
-
-      await processSelectedFile();
-
-    } catch (error) {
-
-      toast('Falha ao abrir arquivo', error.message, 'error', 7000);
 
     }
 

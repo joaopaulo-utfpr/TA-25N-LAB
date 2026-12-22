@@ -448,7 +448,7 @@ code { font-family: var(--mono); font-size: .92em; }
 .dropzone small { font-size: 9.5px; color: var(--muted-2); margin-top: 6px; max-width: 230px; }
 
 .paste-zone { display: flex; flex-direction: column; gap: 7px; padding: 14px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-2); }
-.paste-zone label, .bridge-zone label { font-size: 10.5px; font-weight: 700; color: var(--ink-2); }
+.paste-zone label { font-size: 10.5px; font-weight: 700; color: var(--ink-2); }
 .paste-zone textarea {
   flex: 1; min-height: 92px; resize: vertical;
   padding: 9px 10px; border: 1px solid var(--line); border-radius: 7px;
@@ -456,21 +456,6 @@ code { font-family: var(--mono); font-size: .92em; }
 }
 .paste-zone textarea:focus { outline: none; border-color: #77c3d8; box-shadow: 0 0 0 3px rgba(11, 110, 153, .09); }
 .paste-zone .btn { align-self: flex-start; }
-
-.bridge-zone { display: flex; flex-direction: column; gap: 7px; padding: 14px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-2); }
-.bridge-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.bridge-status { font-size: 9px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: var(--muted-2); }
-.bridge-status.ok { color: var(--green); }
-.bridge-status.off { color: var(--amber); }
-.bridge-zone select {
-  width: 100%; height: 36px; padding: 0 9px;
-  border: 1px solid var(--line); border-radius: 7px;
-  background: #fff; font-size: 11.5px;
-}
-.bridge-zone select:focus { outline: none; border-color: #77c3d8; }
-.bridge-actions { display: flex; gap: 7px; }
-.bridge-zone small { font-size: 9.5px; color: var(--muted-2); line-height: 1.45; }
-.bridge-zone small code { background: #eaf2f6; padding: 1px 4px; border-radius: 3px; }
 
 .import-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 13px; padding-top: 11px; border-top: 1px dashed var(--line); }
 .format-hint { font-size: 10px; color: var(--muted); }
